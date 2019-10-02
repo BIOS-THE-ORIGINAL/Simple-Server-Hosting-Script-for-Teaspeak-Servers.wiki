@@ -2,5 +2,5 @@
 * MySQL 5.7 or MariaDB 10.1.3 or higher
 * A webserver (Apache, NGINX, Caddy, etc.)
 * curl
-* SSl Certifikate
+* SSL Certifikate
 * Teaspeak or Teamspeak Server (With ATHP License)
