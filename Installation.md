@@ -1,43 +1,43 @@
 open the config.php in data/config.php edit all lines
 
 
-![](https://ciphers.pw/attachments/vvcap-2018-11-20-17-17-20-png.1537/)
+![](https://s17.directupload.net/images/191003/jrsp5bi8.png)
 
 
 open the config.php in webinterface folder edit lines  36-38
 
 
-![](https://ciphers.pw/attachments/vvcap-2018-11-20-17-18-36-png.1538/)
+![](https://s17.directupload.net/images/191003/frnbgjtp.png)
 
 
 go back and open afk_checker.php edit line 28 and 30
 
 
-![](https://ciphers.pw/attachments/vvcap-2018-11-20-17-20-17-png.1539/)
+![](https://s17.directupload.net/images/191003/ixvsdnrc.png)
 
 
 open banlist.php edit line 28 and 30
 
 
-![](https://ciphers.pw/attachments/vvcap-2018-11-20-17-20-17-png.1540/)
+![](https://s17.directupload.net/images/191003/fbm8tsf4.png)
 
 
 open serverlist.php edit lines 4-7
 
 
-![](https://ciphers.pw/attachments/vvcap-2018-11-20-17-22-43-png.1541/)
+![](https://s17.directupload.net/images/191003/7k6o7d6e.png)
 
 
 open netstat.php edit lines 86-89 and add youre wanted services
 
 
-![](https://ciphers.pw/attachments/vvcap-2018-11-20-17-23-42-png.1542/)
+![](https://s17.directupload.net/images/191003/fl3v4u9j.png)
 
 
 open index.php and edit lines 17-19, 152
 
 
-![](https://ciphers.pw/attachments/vvcap-2018-11-20-17-24-56-png.1543/)
+![](https://s17.directupload.net/images/191003/vzpl32zh.png)
 
 
-![](https://ciphers.pw/attachments/vvcap-2018-11-20-17-26-34-png.1544/)
+![](https://s17.directupload.net/images/191003/cgs4zkuw.png)
